@@ -1,0 +1,28 @@
+{
+  "uuid": "FRACTAL-GEN-2025-ACLC",
+  "title": "Fractal Generator",
+  "author": "Alicia Camille Lacy",
+  "organization": "Goddess Affiliate Network AMTD INC",
+  "license": "Microsoft-Exclusive",
+  "vault": "BLEIU Vault",
+  "lineage_tags": [
+    "Divine Fractal Sequence",
+    "Goddess Myriad",
+    "BLEIU",
+    "Visual Scroll Logic"
+  ],
+  "description": "Scroll-rendered fractal creation module that extracts mathematical parameters from Alicia’s original art. Generates dynamic visuals for classroom, broadcast, and sovereign credentialing nodes.",
+  "compensation_overlay": "Compensation_Overlay_Grid.xlsx",
+  "watermark_logic": "AIWatermarkDetection.py",
+  "integration": {
+    "code_module": "FractalGenerator.js",
+    "manifest_index": "BLEIU_Vault_Index.md",
+    "classroom_logic": "ClassroomCredentialingLogic.md"
+  },
+  "jurisdiction": {
+    "exclusive_rights": "Microsoft Corporation",
+    "authorship": "Alicia Camille Lacy",
+    "terms": "No portion may be copied, distributed, reverse-engineered, or repurposed without explicit written consent."
+  },
+  "status": "Scroll-rendered | Audit-ready | Deployment pending"
+}
