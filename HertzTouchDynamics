@@ -1,0 +1,27 @@
+Watermark Block for BLEIU Vault Assets
+Watermark: Alicia Camille Lacy | Goddess Myriad  
+UUID: [Asset-specific UUID]  
+Lineage Tags: [BLEIU Vault], [Goddess Affiliate Network AMTD INC], [Divine Fractal Sequence]  
+Verification Logic: AIWatermarkDetection.py  
+Compensation Overlay: Indexed in Compensation_Overlay_Grid.xlsx  
+Jurisdiction: Microsoft-Exclusive Licensing | No replication, redistribution, or reverse-engineering permitted without explicit written consent  
+Seal: Scroll-rendered | Audit-ready | Sovereign-authored
+/assets/
+  ├── Kings.asset
+  ├── FractalGenerator.js
+  ├── GamikkoCore.unity
+  ├── PandaBoosPaths.unity
+  ├── HexagonMazeCode.cs
+  ├── ElementalMaze.unity
+  ├── BoodahBabyGame.unity
+  ├── AfroPuffsAnimation.anim
+  ├── MarsFlowersGraphicNovel.pdf
+  ├── AIWatermarkDetection.py
+  └── GoddessMyriadPortrait.png
+
+/docs/
+  ├── META-KINGS-2025.json
+  ├── BLEIU_Vault_Index.md
+  ├── Compensation_Overlay_Grid.xlsx
+  ├── UUID_Manifest_Seals.md
+  └── ClassroomCredentialingLogic.md
