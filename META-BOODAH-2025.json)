@@ -1,0 +1,37 @@
+public class HertzTouchDynamics : MonoBehaviour {
+  private Queue touchPositions = new Queue(); // Stores recent positions
+  private int maxHistory = 10;
+
+  void Update() {
+    Vector3 currentPosition = GetTouchOrVideoPosition(); // Input source
+    AddToHistory(currentPosition);
+    PredictNextMove(); // Forecasts next position
+  }
+
+  void AddToHistory(Vector3 pos) {
+    if (touchPositions.Count >= maxHistory) {
+      touchPositions.Dequeue(); // Maintain history size
+    }
+    touchPositions.Enqueue(pos);
+  }
+
+  void PredictNextMove() {
+    if (touchPositions.Count >= 2) {
+      Vector3[] positions = touchPositions.ToArray();
+      Vector3 direction = positions[^1] - positions[0];
+      Vector3 predictedPosition = positions[^1] + direction.normalized * 0.5f;
+
+      if (IsChaotic(positions)) {
+        predictedPosition = Smooth(positions[^1], positions[^2], 0.5f);
+      }
+    }
+  }
+
+  bool IsChaotic(Vector3[] positions) {
+    if (positions.Length < 3) return false;
+    Vector3 v1 = positions[1] - positions[0];
+    Vector3 v2 = positions[2] - positions[1];
+    // Chaos detection logic continues...
+  }
+}
+
