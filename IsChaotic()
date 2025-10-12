@@ -1,0 +1,35 @@
+bool IsChaotic(Vector3[] positions) {
+  if (positions.Length < 3) return false;
+
+  float angleThreshold = 45f; // degrees
+  float velocityThreshold = 2.0f; // units per frame
+
+  for (int i = 2; i < positions.Length; i++) {
+    Vector3 v1 = positions[i - 1] - positions[i - 2];
+    Vector3 v2 = positions[i] - positions[i - 1];
+
+    float angle = Vector3.Angle(v1, v2);
+    float velocity = v2.magnitude;
+
+    if (angle > angleThreshold || velocity > velocityThreshold) {
+      return true;
+    }
+  }
+
+  return false;
+}
+
+🧪 2. Implement Smooth() Method
+Vector3 Smooth(Vector3 current, Vector3 previous, float factor) {
+  return Vector3.Lerp(previous, current, factor);
+}
+🔮 3. Log Chaotic Events for Symbolic Mapping
+void LogChaosEvent(Vector3 position, int frame) {
+  Debug.Log($"Chaos detected at frame {frame}, position: {position}");
+  // Optionally: send to symbolic interpreter or gesture classifier
+}
+Then call it inside PredictNextMove()
+if (IsChaotic(positions)) {
+  predictedPosition = Smooth(positions[^1], positions[^2], 0.5f);
+  LogChaosEvent(positions[^1], Time.frameCount);
+}
