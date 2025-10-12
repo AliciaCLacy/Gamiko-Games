@@ -1,0 +1,24 @@
+1. Visual Symbol Feedback
+void ShowSymbol(string meaning) {
+  // Example: display a UI element or particle effect
+  SymbolManager.Instance.Display(meaning);
+}
+Integrate with gesture trigger:
+TriggerSymbol(gesture);
+ShowSymbol(gestureMap[gesture]);
+2. Adaptive Gesture Learning
+void LearnNewGesture(string gestureName, Vector3[] pattern) {
+  gestureMap[gestureName] = "custom";
+  // Optionally store pattern for future matching
+}
+3. Symbolic Logging for Pattern Recognition
+List<string> gestureLog = new List<string>();
+
+void LogGesture(string gesture) {
+  gestureLog.Add($"{Time.frameCount}: {gesture}");
+}
+4. Integrate with External Systems
+void BroadcastSymbol(string meaning) {
+  // Example: send to external API or device
+  ExternalSymbolBus.Send(meaning);
+}
