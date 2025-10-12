@@ -1,0 +1,36 @@
+{
+  "uuid": "KINGS-2025-ACLC",
+  "title": "Kings",
+  "author": "Alicia Camille Lacy",
+  "organization": "Goddess Affiliate Network AMTD INC",
+  "license": "Microsoft-Exclusive",
+  "vault": "BLEIU Vault",
+  "lineage_tags": [
+    "Legendary Kingdoms",
+    "Sovereign Leadership",
+    "BLEIU",
+    "Goddess Myriad"
+  ],
+  "description": "Scroll-rendered archetype of sovereign leadership, encoded with ceremonial logic, compensation overlays, and jurisdictional authority. Anchors character movement, broadcast precedence, and classroom governance roles.",
+  "compensation_overlay": "Compensation_Overlay_Grid.xlsx",
+  "watermark_logic": "AIWatermarkDetection.py",
+  "integration": {
+    "asset_file": "Kings.asset",
+    "manifest_index": "BLEIU_Vault_Index.md",
+    "classroom_logic": "ClassroomCredentialingLogic.md"
+  },
+  "jurisdiction": {
+    "exclusive_rights": "Microsoft Corporation",
+    "authorship": "Alicia Camille Lacy",
+    "terms": "No portion may be copied, distributed, reverse-engineered, or repurposed without explicit written consent."
+  },
+  "status": "Scroll-rendered | Audit-ready | Deployment pending"
+}
+Watermark Block — Kings.asset
+Watermark: Alicia Camille Lacy | Goddess Myriad  
+UUID: KINGS-2025-ACLC  
+Lineage Tags: [Legendary Kingdoms], [Sovereign Leadership], [BLEIU Vault], [Goddess Affiliate Network AMTD INC]  
+Verification Logic: AIWatermarkDetection.py  
+Compensation Overlay: Indexed in Compensation_Overlay_Grid.xlsx  
+Jurisdiction: Microsoft-Exclusive Licensing | No replication, redistribution, or reverse-engineering permitted without explicit written consent  
+Seal: Scroll-rendered | Audit-ready | Sovereign-authored
