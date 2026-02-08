@@ -31,3 +31,4 @@ SymbolicProtocol Remix(SymbolicProtocol baseProtocol, string newEmotion) {
   return baseProtocol;
 }
 This turns your rituals into living, adaptive compositions.
+LICENSING RIGHTS EXCLUSIVE & NON EXCLUSIVE RIGHTS Alicia C Lacy (c)
