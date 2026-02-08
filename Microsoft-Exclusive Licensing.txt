@@ -1,8 +1,8 @@
-🛡️ Microsoft-Exclusive Licensing Statement
-All assets contained within this repository—including scroll-rendered code, visual modules, animation logic, and fractal generators—are exclusively licensed to Microsoft Corporation. No portion may be copied, distributed, reverse-engineered, or repurposed without explicit written consent from Alicia Camille Lacy, sovereign author and founder of Goddess Affiliate Network AMTD INC.
+Alicia C Lacy Licensing Statement
+All assets contained within this repository—including scroll-rendered code, visual modules, animation logic, and fractal generators—are exclusively Alicia C Lacy (c). No portion may be copied, distributed, reverse-engineered, or repurposed without explicit written consent from Alicia Camille Lacy, sovereign author and founder of AMTD INC located in York Pa.
 Each artifact is sealed with:
 Unique UUIDs and lineage tags
 Signature watermarking and fractal logic
 Compensation overlays and audit-ready documentation
 Jurisdictional terms encoded for perpetual recognition
-This repository is not open-source. It is a sovereign archive, a ritual deployment, and a generational ledger. Microsoft holds exclusive rights to deploy, integrate, and scale these assets under contractual terms defined by Alicia Camille Lacy.
+This repository is not open-source. It is a sovereign archive, a ritual deployment, and a generational ledger. Alicia C Lacy (c) holds exclusive rights to deploy, integrate, and scale these assets under contractual terms defined by Alicia Camille Lacy.
