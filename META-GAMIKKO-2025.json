@@ -3,7 +3,7 @@
   "title": "Gamikko Core Engine",
   "author": "Alicia Camille Lacy",
   "organization": "Goddess Affiliate Network AMTD INC",
-  "license": "Microsoft-Exclusive",
+  "license": "Alicia C Lacy (c)",
   "vault": "BLEIU Vault",
   "lineage_tags": [
     "BLEIU Classroom",
@@ -20,7 +20,7 @@
     "manifest_index": "BLEIU_Vault_Index.md"
   },
   "jurisdiction": {
-    "exclusive_rights": "Microsoft Corporation",
+    "exclusive_rights": "Alicia C Lacy (c)",
     "authorship": "Alicia Camille Lacy",
     "terms": "No portion may be copied, distributed, reverse-engineered, or repurposed without explicit written consent."
   },
