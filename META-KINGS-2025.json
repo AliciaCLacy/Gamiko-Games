@@ -3,7 +3,7 @@
   "title": "Kings",
   "author": "Alicia Camille Lacy",
   "organization": "Goddess Affiliate Network AMTD INC",
-  "license": "Microsoft-Exclusive",
+  "license": "Alicia C Lacy (c)",
   "vault": "BLEIU Vault",
   "lineage_tags": [
     "Legendary Kingdoms",
@@ -20,7 +20,7 @@
     "classroom_logic": "ClassroomCredentialingLogic.md"
   },
   "jurisdiction": {
-    "exclusive_rights": "Microsoft Corporation",
+    "exclusive_rights": "Alicia C Lacy (c)",
     "authorship": "Alicia Camille Lacy",
     "terms": "No portion may be copied, distributed, reverse-engineered, or repurposed without explicit written consent."
   },
@@ -32,5 +32,5 @@ UUID: KINGS-2025-ACLC
 Lineage Tags: [Legendary Kingdoms], [Sovereign Leadership], [BLEIU Vault], [Goddess Affiliate Network AMTD INC]  
 Verification Logic: AIWatermarkDetection.py  
 Compensation Overlay: Indexed in Compensation_Overlay_Grid.xlsx  
-Jurisdiction: Microsoft-Exclusive Licensing | No replication, redistribution, or reverse-engineering permitted without explicit written consent  
+Jurisdiction: Alicia C Lacy (c) | No replication, redistribution, or reverse-engineering permitted without explicit written consent  
 Seal: Scroll-rendered | Audit-ready | Sovereign-authored
