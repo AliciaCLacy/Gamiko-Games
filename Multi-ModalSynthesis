@@ -36,3 +36,4 @@ BLEIUVault.Activate(evt.lineageTag, evt.gesture, evt.emotion);
 🔮 4. Narrative Overlay
 Display symbolic meaning as part of a story or ritual interface.
 UIOverlay.ShowNarrative($"Gesture '{evt.gesture}' invoked '{evt.lineageTag}' with emotion '{evt.emotion}'");
+LICENSING RIGHTS EXCLUSIVE & NON EXCLUSIVE RIGHTS Alicia C Lacy (c)
