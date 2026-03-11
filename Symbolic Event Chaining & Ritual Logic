@@ -37,6 +37,6 @@ List<string> ritualLog = new List<string>();
 void LogRitual(string ritualName) {
   ritualLog.Add($"{DateTime.Now}: {ritualName}");
 }
-LICENSING RIGHTS EXCLUSIVE & NON EXCLUSIVE RIGHTS Alicia C Lacy (c)
-BUYER MAY USE THE MODEL FOR THEIR CHAIN CREATION IN FULL SALE AGREEMENT BLEIU VAULT IS NOT 
-FOR SALE NOR IS OUR BLOCK CHAIN. THIS IS SOLELY AN EXAMPLE OF BUILD.
+Licensing Rights Exclusive & Non Exclusive Eights Alicia C Lacy (c)
+
+BUYER MAY USE THE MODEL Once purchase agreement is made forour right sale of the creation sold AS IS.
